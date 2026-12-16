@@ -1,0 +1,9 @@
+project: savantenvs/apr
+target: fuzz_sdbm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sdbm/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sdbm
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,1 @@
+{"protected":"eyJlbmMiOiJBMTI4R0NNIn0","unprotected":{"cty":"application/json"},"recipients":[{"header":{"alg":"dir"},"encrypted_key":""}],"aad":"","iv":"AAAAAAAAAAAAAAAA","ciphertext":"eyJpc3MiOiJqb2UiLCJleHAiOjEzMDA4MTkzODB9","tag":"AAAAAAAAAAAAAAAAAAAAAA"}
